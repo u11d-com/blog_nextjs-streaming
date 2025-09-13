@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Streaming Demo
+
+This project demonstrates advanced rendering techniques in Next.js, including Server-Side Rendering (SSR), Client-Side Rendering (CSR), and React Server Components with streaming. It is designed as an educational resource to showcase how modern web applications can leverage streaming and partial hydration for improved performance and user experience.
+
+## Features
+
+- **Streaming Server Components:** See how React Server Components enable streaming UI updates for faster perceived load times.
+- **SSR & CSR Examples:** Compare traditional SSR and CSR approaches with streaming.
+- **Interactive Analytics:** Track and visualize page rendering events in real time.
+- **Modern Next.js Setup:** Built with the latest Next.js features, TypeScript, and best practices.
 
 ## Getting Started
 
-First, run the development server:
+1. Install dependencies:
+   ```bash
+   npm ci install
+   ```
+2. Run the development server:
+   ```bash
+   npm run dev
+   ```
+3. Open [http://localhost:3000](http://localhost:3000) to view the app.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Project Structure
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- `app/` — Main application code, including subpages for SSR, CSR, and streaming demos.
+- `app/(subpages)/analytics/` — Analytics provider and event tracking components.
+- `app/(subpages)/components/` — Shared UI components for jokes and loading states.
+- `app/utils/` — Utility functions for data fetching.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Purpose
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This repository is intended for developers interested in learning about the latest rendering paradigms in Next.js and React. Explore the code and experiment with different rendering strategies to understand their impact on performance and user experience.
