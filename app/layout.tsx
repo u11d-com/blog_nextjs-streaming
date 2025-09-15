@@ -54,16 +54,22 @@ export default function RootLayout({
                   Server Side Rendering (SSR)
                 </a>
                 <a
+                  href="/csr"
+                  className="block bg-white rounded-lg shadow px-6 py-4 text-center text-lg font-medium hover:bg-blue-50 transition"
+                >
+                  Client Side Rendering (CSR)
+                </a>
+                <a
                   href="/streaming"
                   className="block bg-white rounded-lg shadow px-6 py-4 text-center text-lg font-medium hover:bg-blue-50 transition"
                 >
                   Streaming
                 </a>
                 <a
-                  href="/csr"
+                  href="/streaming-use"
                   className="block bg-white rounded-lg shadow px-6 py-4 text-center text-lg font-medium hover:bg-blue-50 transition"
                 >
-                  Client Side Rendering (CSR)
+                  Streaming with use hook
                 </a>
               </nav>
             </div>
